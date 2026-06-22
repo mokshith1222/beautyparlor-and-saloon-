@@ -230,6 +230,9 @@ export default function Navbar() {
         .mobile-toggle {
           display: none;
           color: inherit;
+          background: none;
+          border: none;
+          cursor: pointer;
         }
         
         .mobile-nav {
@@ -278,7 +281,27 @@ export default function Navbar() {
         @media (max-width: 992px) {
           .desktop-nav { display: none; }
           .logo { position: static; transform: none; }
-          .mobile-toggle { display: block; z-index: 1001; }
+          .mobile-toggle { 
+            display: flex; 
+            align-items: center;
+            justify-content: center;
+            z-index: 1001; 
+            width: 50px;
+            height: 50px;
+            background-color: var(--primary);
+            color: var(--background);
+            border-radius: 50%;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            transition: all 0.3s ease;
+          }
+          .mobile-toggle:active {
+            transform: scale(0.95);
+          }
+          /* When menu is open, make button text black on white background */
+          .navbar.scrolled .mobile-toggle {
+            background-color: var(--text-primary);
+            color: var(--background);
+          }
         }
       `}</style>
     </>
