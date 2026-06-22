@@ -466,7 +466,8 @@ export default function Home() {
         .hero-overlay {
           position: absolute;
           inset: 0;
-          background: linear-gradient(to right, rgba(0,71,65,0.85) 0%, rgba(0,71,65,0.4) 50%, rgba(0,0,0,0) 100%);
+          background: linear-gradient(to right, rgba(0,71,65,0.85) 0%, rgba(0,71,65,0.4) 50%, rgba(0,0,0,0) 100%),
+                      linear-gradient(to bottom, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0) 15%);
         }
         .hero-content {
           color: var(--background);
